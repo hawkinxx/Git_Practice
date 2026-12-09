@@ -13,6 +13,12 @@ def calculate_tax(price, tax):
 
     return price + tax_amount
 
+def calculate_shipping(price):
+
+    if price >= 100:
+        return 0
+
+    return 10
 
 result = calculate_price(100, 20)
 
