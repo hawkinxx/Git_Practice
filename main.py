@@ -19,7 +19,7 @@ def calculate_shipping(price):
         return 0
 
     return 10
-
+ssss
 result = calculate_price(100, 20)
 
 final_result = calculate_tax(result, 10)
