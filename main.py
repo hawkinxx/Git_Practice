@@ -24,4 +24,4 @@ result = calculate_price(100, 20)
 
 final_result = calculate_tax(result, 10)
 
-print(final_result)
+print(final_result+ calculate_shipping(final_result))
