@@ -1,3 +1,14 @@
+import pathlib
+import customers
+
+print("hello customer pleas give us your number")
+
+give = customers.get_name()
+
+print("what do you want? and how many?")
+
+buy = customers.buy()
+
 def calculate_price(price, discount):
 
     discount_amount = price * discount / 100
